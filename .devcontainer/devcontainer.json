@@ -21,5 +21,5 @@
       }
     }
   },
-  "postCreateCommand": "cat /etc/smrs-toolchain-versions.txt"
+  "postCreateCommand": "command -v ssh >/dev/null || (apt-get update -qq && apt-get install -y -qq --no-install-recommends openssh-client >/dev/null); cat /etc/smrs-toolchain-versions.txt"
 }

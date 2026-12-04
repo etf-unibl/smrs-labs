@@ -15,6 +15,10 @@ used later in the course. New labs are released during the semester (see *New la
    invitation – accept it within 7 days.
 3. Clone your repository, open it in VS Code and choose *Reopen in Container*. The first start
    downloads the course image (a few minutes).
+   Cloning with **SSH** (`git@github.com:...`) is recommended. The container uses the SSH key of your
+   computer, so load it into the ssh-agent once; on Windows, in PowerShell as administrator:
+   `Get-Service ssh-agent | Set-Service -StartupType Automatic; Start-Service ssh-agent; ssh-add`
+   (on Linux/macOS: `ssh-add`). Cloning with HTTPS works without this step.
 4. Open the README of the current lab and follow it.
 
 ## Labs
