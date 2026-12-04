@@ -9,7 +9,7 @@ target_link_options(lab01.elf PRIVATE
 set(QEMU_CMD qemu-system-arm -M mps2-an385 -nographic -monitor none
     -semihosting-config enable=on,target=native -kernel $<TARGET_FILE:lab01.elf>)
 
-# run until the firmware exits via semihosting (Ctrl-A X aborts QEMU)
+# run until the firmware exits via semihosting (Ctrl-C aborts QEMU)
 add_custom_target(lab01-run COMMAND ${QEMU_CMD} DEPENDS lab01.elf USES_TERMINAL VERBATIM)
 # start halted and wait for GDB on port 1234:  gdb-multiarch -x lab01-arm-cortex-m/gdbinit
 add_custom_target(lab01-debug COMMAND ${QEMU_CMD} -s -S DEPENDS lab01.elf USES_TERMINAL VERBATIM)

@@ -29,7 +29,7 @@ every `TODO` into the expected output.
 
 | Command | Purpose |
 |---|---|
-| `cmake --build --preset target --target lab01-run` | run in QEMU until the program exits (Ctrl-A X aborts) |
+| `cmake --build --preset target --target lab01-run` | run in QEMU until the program exits (Ctrl-C aborts) |
 | `cmake --build --preset target --target lab01-debug` | start QEMU halted and wait for GDB on port 1234 |
 | `gdb-multiarch -x lab01-arm-cortex-m/gdbinit` | in a second terminal: connect GDB, breakpoints preset |
 | `cmake --build --preset target --target lab01-inspect` | write disassembly (`lab01.lst`) and symbols (`lab01.sym`) to `build/target/lab01-arm-cortex-m/` |
