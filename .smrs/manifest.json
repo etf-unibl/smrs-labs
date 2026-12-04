@@ -1,0 +1,31 @@
+{
+ "session": 1,
+ "files": {
+  ".clang-format": "a52199d41b7715f70d2df90c1445985bc47a6218e94f0e5fb9cb8a373dfa71ee",
+  ".devcontainer/Dockerfile": "859fc9fa86430cb3e90537ef3ecc9cc5bd422fa0e19ea8662b7e4ed77a421b23",
+  ".devcontainer/build-locally/devcontainer.json": "7e6ecb5a0b9e95d2745b310a013703da8c5db2a0668d2bf2f9530dfaa636deab",
+  ".devcontainer/devcontainer.json": "5901e50b8ed6b88d0b6c3292e10a65f64f782c1c2dc7a935b09eb66b36a07f24",
+  ".gitattributes": "753c8468d4d7b5ea1d51a637cd6302495d6c3c6e7a8f6090560fdcd7eb2f3ced",
+  ".github/workflows/devcontainer-image.yml": "5d0ba8a17e713e55b62152148103e15c971a94dfcbd5b8587352debbecf41ede",
+  ".gitignore": "368ca9040ded59deddc0248b193e9fe2b0a58503a7f559c4fc9649d5650161c5",
+  "CMakeLists.txt": "3bb78dabb49db94493713252b12b318e310b3702c8aa419ca82e22f1bcc1a9c6",
+  "CMakePresets.json": "8f5539b4fea51bb066f9e29fb3e8f65378622e938da3633ad88c26dc5249ee17",
+  "README.md": "5e45209c7e4f3d782e4ca8b7882bf1c36ee24bd2ab49e7046da76afbd3263f8b",
+  "cmake/arm-none-eabi.cmake": "b1b5ec4952a23f7e42e07bcc182c65b581cb6901e457bd9f7b8ac25873a80aeb",
+  "lab01-arm-cortex-m/CMakeLists.txt": "0533e757e3f10fcf79b68d8b9450def7e207785a73fa0d3c1795a3413a3f1084",
+  "lab01-arm-cortex-m/README.md": "7d7825c9c72176ca69bb0918a94980223b414c234532371a0a67d9dd50d67acf",
+  "lab01-arm-cortex-m/REPORT.md": "8f8422a877fbce5a0f5f2f00ff94d9e2f2fa734cfa20f882d9e1e17e0d27d011",
+  "lab01-arm-cortex-m/gdbinit": "d6ef5da263a9dfa56b854429b04f9ef4007c6086611b63120f2b852d511e02d7",
+  "lab01-arm-cortex-m/src/cm3.h": "2b5083ed3a4896bf5194951bc7bfb83083522dd7f8be189c6e1398c2a2f0a140",
+  "lab01-arm-cortex-m/src/faults.c": "9989805e8fb568791041d4acc472661b39052c352a6481e29a445d5d31c61b15",
+  "lab01-arm-cortex-m/src/lab01.h": "87bc7c1712747b378927e12f0f161e8e19be2c007731150b4b4817bbd59faaa9",
+  "lab01-arm-cortex-m/src/linker.ld": "35b9fc0cd3d25482be78537b4667bbf2bc85f5671b2819c3bfe3c737b5e09dfe",
+  "lab01-arm-cortex-m/src/main.c": "186b37c98e242a1cc4f6642026ec9bf00d83a7b6a4645d580d3640e1014b7344",
+  "lab01-arm-cortex-m/src/semihost.c": "71300a84fa8b99095aabfd66bf740933762ad2b9eb4df1ba9e45082a82481f27",
+  "lab01-arm-cortex-m/src/semihost.h": "4a02003193072290450c5e1822fe869decd2a95f56441156f8c06f633c017fdc",
+  "lab01-arm-cortex-m/src/startup.c": "dadccc2c17a2085eb117ad3e292b3e65fb6054c4b5fa49c9399a878a47135152",
+  "lab01-arm-cortex-m/src/tasks.c": "91b2b3f31d26d6d0d269ddfe93c06117d0b0b673842a909ca4b9c06a292138ef",
+  "tools/check.sh": "aa17042f745a5aa1b298cdbf8e0d8f2c24b5a38bc2e8bb74af99c06de11bf370",
+  "tools/get_lab.py": "bafc003cae51a3db3d07ef9f467203ddc189db5c3af4cbb1c83959de70047dde"
+ }
+}

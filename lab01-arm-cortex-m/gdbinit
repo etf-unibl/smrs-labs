@@ -1,0 +1,11 @@
+# gdb-multiarch -x lab01-arm-cortex-m/gdbinit   (after: cmake --build --preset target --target lab01-debug)
+file build/target/lab01-arm-cortex-m/lab01.elf
+target remote localhost:1234
+set confirm off
+break Reset_Handler
+break main
+break SysTick_Handler
+break IRQ0_Handler
+break MemManage_Handler
+break hardfault_report
+echo \n*** Halted at reset. Try: info registers, x/2wx 0, stepi, continue, bt, x/8wx $sp ***\n

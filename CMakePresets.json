@@ -1,0 +1,21 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "target",
+      "displayName": "Target: bare-metal Arm Cortex-M firmware for QEMU",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/target",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "target",
+      "configurePreset": "target"
+    }
+  ]
+}
